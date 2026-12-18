@@ -39,6 +39,14 @@ A personal project to help dog owners arrange meetups at dog friendly locations,
 
 The project started from a Dev Academy template.
 
+### ✅ [Todo Full Stack](https://github.com/lance-mafi/todo-full-stack)
+
+An individual Dev Academy assessment connecting a React frontend, Express API and database to manage tasks.
+
+- **My contributions:** Completed the full stack application, added PostgreSQL support for deployment and improved form accessibility.
+- **Tech:** React, TypeScript, TanStack Query, Express, Knex and SQLite.
+- **What I learned:** How task data flows through the full stack, how mutations update stored data, and how to improve keyboard access to form controls.
+
 ### 🎓 Alumni-Hub — Final Group Project
 
 A collaborative learning resource application built during Dev Academy. The group repository is internal.
